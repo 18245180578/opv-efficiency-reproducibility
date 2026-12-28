@@ -1,0 +1,5 @@
+/analysis/*.zip
+/analysis/*.csv
+/analysis/*.json
+/analysis/figures/
+__pycache__/
